@@ -7,7 +7,7 @@ int fun(int* ptr)
 }
 int main(void)
 {
-	const int val = 10;
+	const int val = 10; 
 	const int *ptr = &val;
 	int *ptr1 = const_cast <int *>(ptr);
 	cout << fun(ptr1);
