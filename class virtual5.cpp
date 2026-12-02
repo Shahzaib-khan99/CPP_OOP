@@ -15,7 +15,7 @@ public:
     Left() { cout << "Left constructor\n"; }
 };
 
-class Right : virtual public Root {
+class Right : virtual public Root { 
 public:
     Right() { cout << "Right constructor\n"; }
 };
