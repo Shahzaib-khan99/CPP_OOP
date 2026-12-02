@@ -3,7 +3,7 @@ using namespace std;
 
 class A {
 public:
-    A() { cout << "A constructor\n"; }
+    A() { cout << "A constructor\n"; } 
 };
 
 class B : virtual public A {
