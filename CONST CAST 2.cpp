@@ -3,7 +3,7 @@ using namespace std;
 
 int fun(int* ptr)
 {
-	return (*ptr + 10);
+	return (*ptr + 10); 
 }
 int main(void)
 {
